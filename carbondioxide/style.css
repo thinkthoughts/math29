@@ -736,3 +736,19 @@ h1,h2,h3 {letter-spacing:-.035em;}
 .wordmark .mark {border-color:var(--nav-link);color:var(--nav-link);}
 .wordmark .domain {color:var(--nav-link);}
 html[data-theme="dark"] .hero.plain h1 {color:var(--heading-color);}
+
+/* Cinematic-style bibliographic note above the home hero title. */
+.book-reference {
+  margin: 0 0 18px;
+  max-width: 65ch;
+  color: var(--muted);
+  font-size: clamp(.86rem, 1.3vw, 1rem);
+  font-weight: 450;
+  line-height: 1.55;
+  letter-spacing: .01em;
+}
+.hero .book-reference { color: #d1e4ec; }
+.hero .book-reference a { color: #e7f4ff; text-decoration-thickness: 1px; }
+.hero .book-reference cite { font-style: italic; }
+html[data-theme="light"] .hero .book-reference { color: var(--muted); }
+html[data-theme="light"] .hero .book-reference a { color: var(--link); }
