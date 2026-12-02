@@ -1,0 +1,14 @@
+/* Shared independent-research tokens for legacy carbondioxide.now pages.
+   Mirrors rlt-fro.now/styles/site.css. Existing page structure is preserved. */
+:root {color-scheme:light;
+--bg:#f8fafc;--paper:#fff;--panel:#fff;--ink:#152a3a;--fg:#152a3a;--text:#152a3a;
+--sub:#516676;--soft:#516676;--muted:#516676;--line:#d4e0e7;
+--accent:#116c79;--light:#f0f5f8;--gold:#a45b27;}
+@media(prefers-color-scheme:dark){
+:root {color-scheme:dark;--bg:#0c141c;--paper:#13212d;--panel:#13212d;
+--ink:#eef4fb;--fg:#eef4fb;--text:#eef4fb;--sub:#b3c6d4;--soft:#b3c6d4;
+--muted:#b3c6d4;--line:#304758;--accent:#75dcdb;--light:#182a37;--gold:#f0c78e;}
+}
+h1,h2,h3 {letter-spacing:-.035em;}
+a {text-underline-offset:3px;}
+a:focus-visible {outline:3px solid var(--accent);outline-offset:4px;}
