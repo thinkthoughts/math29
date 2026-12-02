@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="dark light" name="color-scheme"/>
-<meta content="RLT independent research on [C]Worthy modeling, a submitted employment application, open ROMS-Tools and UCLA-ROMS PRs, C-Star time-step verification and new ROMS-MARBL-GPU research." name="description"/>
+<meta content="RLT independent research on [C]Worthy modeling, a submitted employment application, open ROMS-Tools and UCLA-ROMS PRs, C-Star time-step verification and new ROMS-MARBL-GPU, Hvalfjörður and ocean-metrics research." name="description"/>
 <title>[C]Worthy · Earth, ocean science &amp; independent verification · carbondioxide.now</title>
 <link rel="stylesheet" href="../research.css?v=20261202"/>
 </head>
@@ -13,7 +13,7 @@
 <header>
 <div class="wrap top">
 <a class="brand" href="/">carbondioxide.now</a>
-<nav aria-label="Page navigation" class="nav"><a href="#status">Application &amp; work</a><a href="#gpu">GPU</a><a href="#progress">Research</a><a href="#roadmaps">Earlier roadmap</a><a href="#earth">Earth</a><a href="#sources">Sources</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">◐ Theme</button></nav>
+<nav aria-label="Page navigation" class="nav"><a href="#status">Application &amp; work</a><a href="#gpu">GPU</a><a href="#validation">Application &amp; validation</a><a href="#progress">Research</a><a href="#roadmaps">Earlier roadmap</a><a href="#earth">Earth</a><a href="#sources">Sources</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">◐ Theme</button></nav>
 </div>
 </header>
 <main class="wrap">
@@ -22,7 +22,7 @@
 <h1>[C]Worthy</h1>
 <!--<p class="lead">The Earth's carbon cycle is its history. It's imperative that we prioritize accurate science like clean datacenters ocean carbon dioxide removal.</p>
 <p class="lede-note">-->
-<p class="lead">[C]Worthy develops open-source tools for ocean carbon dioxide removal research. Dan Hawkley is conducting independent Reading Level Test (RLT) research and code-level contributions across C-Star, ROMS-Tools, UCLA-ROMS, and now the newly published ROMS-MARBL-GPU repository. An employment application and public source contributions are documented separately; neither establishes affiliation or endorsement.</p>
+<p class="lead">[C]Worthy develops open-source tools for ocean carbon dioxide removal research. Dan Hawkley is conducting independent Reading Level Test (RLT) research and code-level contributions across C-Star, ROMS-Tools, UCLA-ROMS, and the newly published ROMS-MARBL-GPU repository, with Hvalfjörður recipes and ocean-metrics added as prospective research targets. An employment application and public source contributions are documented separately; neither establishes affiliation or endorsement.</p>
 <div class="actions"><a href="#status">Application and contributions ↓</a><a href="#gpu">ROMS-MARBL-GPU ↓</a><a href="#progress">RLT verification records ↓</a><a href="https://rlt-fro.now/cross-fro/cworthy/">RLT-FRO research page ↗</a></div>
 </div>
 <section aria-labelledby="status-title" id="status">
@@ -56,6 +56,17 @@
 <p class="note small">Initial code inspection of <a href="https://github.com/CWorthy-ocean/roms-marbl-gpu/blob/main/tools/cmp_nc.py"><code>tools/cmp_nc.py</code></a> shows variables unique to either file are reported but omitted from equality checks, and reported differences are not explicitly returned as a failure exit status. These are research hypotheses for adversarial tests, not established runtime defects, accepted patches or scientific validation.</p>
 <div class="repos"><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">GPU repository <span>GPLv3 · source and beta documentation</span></a><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu/blob/main/AGENTS.md">Verification protocol <span>CPU parity, tiling, numerical tolerance and reproducibility</span></a></div>
 </section>
+<section aria-labelledby="validation-title" id="validation">
+<p class="eyebrow">New research targets · December 2, 2026 · RLT-HVF-001 / RLT-OM-001 proposed</p>
+<h2 id="validation-title">Scientific applications and model–observation correspondence.</h2>
+<div class="cols">
+<article class="panel"><p class="mini">RLT-HVF-001 · Source finding</p><h3>Hvalfjörður recipes</h3><p>Reproducible ocean alkalinity enhancement modeling in Iceland. Initial inspection of <a href="https://github.com/thinkthoughts/hvalfjordur-recipes/blob/main/analysis/roms_regrid.py"><code>analysis/roms_regrid.py</code></a> confirms reversed longitude and latitude unit declarations in all three regridding functions. Proposed metadata-only correction with synthetic regression tests; investigate axis spacing and staggered grids separately.</p></article>
+<article class="panel"><p class="mini">RLT-OM-001 · Proposed</p><h3>Ocean Metrics</h3><p>Model–observation alignment, spatial and temporal coordinates, units, masks, skill metrics and reproducibility. Proposed source-pinned investigation and independently testable comparison contracts.</p></article>
+<article class="panel"><p class="mini">Cross-repository research</p><h3>Scientific workflow correspondence</h3><p>Connect simulation preparation, execution, numerical output and evaluation. Hvalfjörður nested domains offer candidate application cases for C-Star time-step contracts. Physical carbon-removal conclusions require independent observational evidence.</p></article>
+</div>
+<p class="note small">Both repositories have been forked. Coordinate metadata mismatch is confirmed by source inspection; runtime regression tests, candidate patches, independent audits and upstream submissions remain pending. Grid-spacing behavior remains a research hypothesis.</p>
+<div class="repos"><a href="https://github.com/thinkthoughts/hvalfjordur-recipes">Hvalfjörður recipes fork <span>RLT-HVF-001 · proposed coordinate regression</span></a><a href="https://github.com/thinkthoughts/ocean-metrics">Ocean Metrics fork <span>RLT-OM-001 · proposed validation research</span></a><a href="https://github.com/CWorthy-ocean/hvalfjordur-recipes">Hvalfjörður upstream <span>Scientific application</span></a><a href="https://github.com/CWorthy-ocean/ocean-metrics">Ocean Metrics upstream <span>Model–observation evaluation</span></a></div>
+</section>
 <section aria-labelledby="earth-title" id="earth">
 <p class="eyebrow">Earth · Physical context</p>
 <h2 id="earth-title">Earth's carbon cycle, measured and modeled.</h2>
@@ -71,7 +82,7 @@
 <section aria-labelledby="cworthy-title" id="cworthy">
 <p class="eyebrow">[C]Worthy · Open-source ocean science</p>
 <h2 id="cworthy-title">Models, datasets, and reproducible workflows.</h2>
-<p>[C]Worthy develops open-source ocean CDR modeling tools, datasets, and workflows for evaluating intervention sites, carbon removal, environmental risks, and monitoring strategies. This study examines four linked components of that software infrastructure, with GPU research newly scoped.</p>
+<p>[C]Worthy develops open-source ocean CDR modeling tools, datasets, and workflows for evaluating intervention sites, carbon removal, environmental risks, and monitoring strategies. This study examines six components of that software infrastructure, including newly scoped GPU, scientific application and model–observation validation research.</p>
 <div class="cols">
 <article class="panel"><p class="mini">Simulation</p><h3>UCLA-ROMS</h3><p>Numerical ocean-model implementation, including vertical-coordinate calculations and model output.</p></article>
 <article class="panel"><p class="mini">Data and analysis</p><h3>ROMS-Tools</h3><p>Grid and forcing preparation, partitioning, carbon-quantity conversions, and simulation analysis.</p></article>
@@ -143,7 +154,7 @@
 <section aria-labelledby="sources-title" id="sources">
 <p class="eyebrow">Evidence and source code</p>
 <h2 id="sources-title">Source code, verification records, and reproducible evidence.</h2>
-<p class="section-intro">These repositories provide the source branches, tests, formal certificates and verification records. Four upstream PRs have since been submitted. The new GPU repo is currently a research lead, not an RLT contribution or completed validation.</p>
+<p class="section-intro">These repositories provide the source branches, tests, formal certificates and verification records. Four upstream PRs have since been submitted. The GPU, Hvalfjörður and ocean-metrics repositories are currently research leads, not submitted RLT contributions or completed validations.</p>
 <div class="repos">
 <a href="https://github.com/thinkthoughts/rlt/tree/research/rlt-cstar-011">RLT-CSTAR research <span>Certificates, Lean checks, milestones, research records</span></a>
 <a href="https://github.com/thinkthoughts/roms-tools">ROMS-Tools fork <span>Five tested proposed contribution branches</span></a>
