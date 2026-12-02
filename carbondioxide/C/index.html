@@ -1,93 +1,61 @@
 <!doctype html>
 
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="light dark" name="color-scheme"/>
+<meta content="dark light" name="color-scheme"/>
 <meta content="Earth carbon cycle, ocean carbon dioxide removal, [C]Worthy modeling software, Convergent Research, and independently verified RLT-CSTAR contributions." name="description"/>
 <title>[C]Worthy · Earth, ocean science &amp; independent verification · carbondioxide.now</title>
-<style>
-    :root {
-      color-scheme: light dark;
-      --bg: #fafaf7;
-      --fg: #212927;
-      --soft: #5a6761;
-      --line: #d7ddd7;
-      --subtle: #f0f3ed;
-      --accent: #285e4f;
-      --accent2: #dfece5;
-      --max: 980px;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg:#141b18; --fg:#e8efe9; --soft:#b4c3b8; --line:#34443a; --subtle:#1e2a23; --accent:#a1dcc0; --accent2:#263e32; }
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--bg); color: var(--fg); font: 400 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    a { color: var(--accent); text-underline-offset: 3px; }
-    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-    .wrap { width: min(calc(100% - 42px), var(--max)); margin: auto; }
-    header { border-bottom: 1px solid var(--line); }
-    .top { display: flex; justify-content: space-between; gap: 18px; align-items: center; padding: 18px 0; }
-    .brand { font-size: 16px; font-weight: 300; letter-spacing: .015em; color: var(--fg); text-decoration: none; white-space: nowrap; }
-    .nav { display: flex; gap: 18px; font-size: 13px; flex-wrap: wrap; }
-    .nav a { color: var(--soft); text-decoration: none; }
-    .nav a:hover { color: var(--fg); text-decoration: underline; }
-    main { padding-bottom: 72px; }
-    .hero { padding: 73px 0 57px; border-bottom: 1px solid var(--line); }
-    .eyebrow { margin: 0 0 12px; font-size: 12px; text-transform: uppercase; letter-spacing: .14em; font-weight: 600; color: var(--accent); }
-    h1 { font-size: clamp(3rem, 8.2vw, 6.1rem); line-height: 1.03; font-weight: 300; margin: 0 0 28px; }
-    h2 { font-size: clamp(1.55rem, 3.2vw, 2.2rem); line-height: 1.2; letter-spacing: -.035em; font-weight: 400; margin: 0 0 15px; }
-    h3 { font-size: 1.05rem; line-height: 1.35; font-weight: 620; margin: 0 0 7px; }
-    .lead { font-size: clamp(1.16rem, 2.1vw, 1.52rem); line-height: 1.5; max-width: 780px; font-weight: 350; margin: 0; }
-    .lede-note { color: var(--soft); font-size: 14px; margin-top: 23px; max-width: 790px; }
-    .actions { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 30px; font-size: 14px; }
-    .actions a { font-weight: 600; }
-    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
-    .section-intro { color: var(--soft); max-width: 730px; margin-top: 0; }
-    .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 28px; }
-    .panel { border: 1px solid var(--line); border-radius: 12px; padding: 23px 20px; background: var(--subtle); }
-    .panel p { margin: 0; font-size: 14px; color: var(--soft); }
-    .panel .mini { margin: 0 0 12px; color: var(--accent); text-transform: uppercase; letter-spacing: .1em; font-size: 11px; font-weight: 700; }
-    .progress { list-style: none; padding: 0; margin: 24px 0 0; }
-    .progress li { display: grid; grid-template-columns: 108px 1fr; gap: 20px; padding: 19px 0; border-top: 1px solid var(--line); }
-    .progress time, .progress .step { color: var(--accent); font-size: 12px; font-weight: 650; letter-spacing: .03em; }
-    .progress p { margin: 6px 0 0; color: var(--soft); }
-    .status { display: inline-block; border-radius: 999px; padding: 3px 10px; color: var(--fg); border: 1px solid var(--line); font-size: 11px; font-weight: 600; vertical-align: middle; margin-left: 8px; white-space: nowrap; }
-    .note { border-left: 3px solid var(--accent); padding: 3px 0 3px 18px; margin: 24px 0 0; color: var(--soft); }
-    .roadmap { padding: 22px 0; border-top: 1px solid var(--line); }
-    .roadmap h3 { margin-bottom: 9px; }
-    .roadmap p { margin: 6px 0; }
-    .roadmap ol { padding-left: 21px; margin: 12px 0; }
-    .roadmap li { margin: 6px 0; }
-    .meta { font-size: 13px; color: var(--soft); }
-    .small { font-size: 14px; }
-    .repos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; margin: 24px 0 0; }
-    .repos a { display: block; border: 1px solid var(--line); border-radius: 9px; padding: 12px 15px; text-decoration: none; font-size: 14px; }
-    .repos a:hover { background: var(--subtle); }
-    .repos span { display: block; font-size: 12px; color: var(--soft); }
-    footer { display: flex; gap: 15px; justify-content: space-between; flex-wrap: wrap; padding: 26px 0 42px; color: var(--soft); font-size: 12px; }
-    footer a { color: inherit; }
-    @media (max-width: 680px) { .hero { padding: 51px 0 45px; } .cols, .repos { grid-template-columns: 1fr; } .progress li { grid-template-columns: 1fr; gap: 4px; } .top { align-items: flex-start; } .nav { gap: 12px; } }
-  </style>
+<link rel="stylesheet" href="../research.css?v=20261202"/>
 </head>
 <body>
 <header>
 <div class="wrap top">
 <a class="brand" href="/">carbondioxide.now</a>
-<nav aria-label="Page navigation" class="nav"><a href="#earth">Earth</a><a href="#cworthy">[C]Worthy</a><a href="#verification">Verification</a><a href="#progress">Evidence</a><a href="#roadmaps">Roadmaps</a><a href="#sources">Sources</a></nav>
+<nav aria-label="Page navigation" class="nav"><a href="#status">Application &amp; work</a><a href="#gpu">GPU</a><a href="#progress">Research</a><a href="#roadmaps">Earlier roadmap</a><a href="#earth">Earth</a><a href="#sources">Sources</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">◐ Theme</button></nav>
 </div>
 </header>
 <main class="wrap">
 <div class="hero">
-<p class="eyebrow">Earth systems · Ocean carbon · Scientific software · Verification</p>
-<h1 style="color: gold;">[C]Worthy</h1>
+<p class="eyebrow">RLT · Independent scientific software research · Updated December 2, 2026</p>
+<h1>[C]Worthy</h1>
 <!--<p class="lead">The Earth's carbon cycle is its history. It's imperative that we prioritize accurate science like clean datacenters ocean carbon dioxide removal.</p>
 <p class="lede-note">-->
-<p class="lead">[C]Worthy develops open-source tools for ocean carbon dioxide removal research. <span style="color: gold;">Reading Level Test (RLT)</span><!--, working with ChatGPT, Claude, Lean 4, and independent numerical verification,--> has examined three of its codebases and assembled reproducible engineering corrections and scientific findings for review. Convergent Research's focus on scientific infrastructure and formalization provides a related research context. This study is independently conducted.</p>
-<div class="actions"><a href="#progress">RLT verification results ↓</a><a href="#roadmaps">Proposed review roadmaps ↓</a><a href="#earth">Earth and ocean context ↓</a></div>
+<p class="lead">[C]Worthy develops open-source tools for ocean carbon dioxide removal research. Dan Hawkley is conducting independent Reading Level Test (RLT) research and code-level contributions across C-Star, ROMS-Tools, UCLA-ROMS, and now the newly published ROMS-MARBL-GPU repository. An employment application and public source contributions are documented separately; neither establishes affiliation or endorsement.</p>
+<div class="actions"><a href="#status">Application and contributions ↓</a><a href="#gpu">ROMS-MARBL-GPU ↓</a><a href="#progress">RLT verification records ↓</a><a href="https://rlt-fro.now/cross-fro/cworthy/">RLT-FRO research page ↗</a></div>
 </div>
+<section aria-labelledby="status-title" id="status">
+<p class="eyebrow">Application and contribution register · December 2, 2026</p>
+<h2 id="status-title">Application submitted. Independent research continues.</h2>
+<p>Dan Hawkley submitted an application for a position at [C]Worthy and received an automatic confirmation that it was logged for rolling review. No interview, employment offer, or substantive response has been recorded as of December 2, 2026. This status is applicant-reported, distinct from public GitHub evidence.</p>
+<div class="cols">
+<article class="panel"><p class="mini">Employment</p><h3>Application received</h3><p>Automatic receipt confirmed. Further response not recorded.</p></article>
+<article class="panel"><p class="mini">Submitted code</p><h3>Four upstream PRs</h3><p>Two ROMS-Tools PRs and two UCLA-ROMS PRs are open and unmerged as checked December 2.</p></article>
+<article class="panel"><p class="mini">Verification</p><h3>C-Star integration in re-audit</h3><p>Narrow issue #266 implementation PASS; generator integration HOLD repairs await independent review.</p></article>
+</div>
+<ol class="progress">
+<li><span class="step">RT-4 · submitted</span><div><h3>ROMS-Tools: zero-valued stretching parameters</h3><p>Independent audit PASS. <a href="https://github.com/CWorthy-ocean/roms-tools/pull/742">PR #742</a> open, unmerged; acceptance not established.</p></div></li>
+<li><span class="step">RT-2 · submitted</span><div><h3>ROMS-Tools: carbon-to-CO₂ mass conversion</h3><p>Independent regression-test audit PASS. <a href="https://github.com/CWorthy-ocean/roms-tools/pull/743">PR #743</a> open, unmerged.</p></div></li>
+<li><span class="step">RT-3 / RT-5</span><div><h3>ROMS-Tools: audited dependent candidates</h3><p>CDR unit-contract and numerically stable SM09 branches have independent PASS records; not submitted. They depend respectively on RT-2 and RT-4.</p></div></li>
+<li><span class="step">UR-3 / UR-4</span><div><h3>UCLA-ROMS: compiler continuation and failure propagation</h3><p><a href="https://github.com/CESR-lab/ucla-roms/pull/112">PR #112</a> and <a href="https://github.com/CESR-lab/ucla-roms/pull/113">PR #113</a> open, unmerged; upstream is CESR-lab rather than [C]Worthy.</p></div></li>
+<li><span class="step">RLT-CSTAR-002</span><div><h3>C-Star: time-step divisibility</h3><p>Narrow runtime validation passed independent adversarial audit at <code>c03532c7</code> (1,383 affected tests passed). Forge and spinup integration failed its first audit; repairs at <a href="https://github.com/thinkthoughts/C-Star/tree/rlt-cstar-002-integration"><code>5591327a</code></a> await re-audit. No upstream PR submitted. <a href="https://github.com/CWorthy-ocean/C-Star/issues/266">Issue #266</a>.</p></div></li>
+<li><span class="step">UR-2</span><div><h3>UCLA-ROMS: SM09 scientific acceptance</h3><p>Standalone numerical and mathematical gates PASS; exact integration benchmark remains FAIL. No scientific acceptance claim.</p></div></li>
+</ol>
+<p class="note small">Independent PASS refers to scoped software checks, not full ROMS integration or physical verification. No upstream PR, employment result or model outcome is implied beyond the expressly linked evidence. <a href="https://rlt-fro.now/contributions.json">Contribution status register</a> · <a href="https://rlt-fro.now/attribution/">Attribution policy</a>.</p>
+</section>
+<section aria-labelledby="gpu-title" id="gpu">
+<p class="eyebrow">New repository · CPU/GPU correspondence · RLT-GPU-001 proposed</p>
+<h2 id="gpu-title">ROMS-MARBL-GPU: faster modeling, independently testable claims.</h2>
+<p>On December 2, 2026, [C]Worthy published Scott Bachman's article <a href="https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus">Towards more performant regional ocean modeling on GPUs</a>. The CUDA Fortran beta includes physics, MARBL biogeochemistry and CDR tracers, and documents CPU/GPU comparisons. The authors report a 21× full-time-step node-for-node speedup on their Pacific benchmark and an 11× end-to-end speedup for a 120-day California Current run. Both are workload- and hardware-specific upstream results, not independently repeated by RLT.</p>
+<div class="cols">
+<article class="panel"><p class="mini">Specification</p><h3>CPU/GPU numerical correspondence</h3><p>Per-kernel roundoff comparisons, CPU strict-versus-regular references, and perturbation-based long-run benchmarks.</p></article>
+<article class="panel"><p class="mini">Compatibility</p><h3>UCLA-ROMS v0.11.0</h3><p>The beta reads CPU namelist and input files in a documented compatibility scope; C-Star blueprint support is planned, not yet delivered.</p></article>
+<article class="panel"><p class="mini">RLT entry</p><h3>Comparison-tool verification</h3><p>Proposed read-only audit of variable coverage, equality rules, process exit status, and synthetic NetCDF cases.</p></article>
+</div>
+<p class="note small">Initial code inspection of <a href="https://github.com/CWorthy-ocean/roms-marbl-gpu/blob/main/tools/cmp_nc.py"><code>tools/cmp_nc.py</code></a> shows variables unique to either file are reported but omitted from equality checks, and reported differences are not explicitly returned as a failure exit status. These are research hypotheses for adversarial tests, not established runtime defects, accepted patches or scientific validation.</p>
+<div class="repos"><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">GPU repository <span>GPLv3 · source and beta documentation</span></a><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu/blob/main/AGENTS.md">Verification protocol <span>CPU parity, tiling, numerical tolerance and reproducibility</span></a></div>
+</section>
 <section aria-labelledby="earth-title" id="earth">
 <p class="eyebrow">Earth · Physical context</p>
 <h2 id="earth-title">Earth's carbon cycle, measured and modeled.</h2>
@@ -103,13 +71,13 @@
 <section aria-labelledby="cworthy-title" id="cworthy">
 <p class="eyebrow">[C]Worthy · Open-source ocean science</p>
 <h2 id="cworthy-title">Models, datasets, and reproducible workflows.</h2>
-<p>[C]Worthy develops open-source ocean CDR modeling tools, datasets, and workflows for evaluating intervention sites, carbon removal, environmental risks, and monitoring strategies. This study examines three components of that software infrastructure.</p>
+<p>[C]Worthy develops open-source ocean CDR modeling tools, datasets, and workflows for evaluating intervention sites, carbon removal, environmental risks, and monitoring strategies. This study examines four linked components of that software infrastructure, with GPU research newly scoped.</p>
 <div class="cols">
 <article class="panel"><p class="mini">Simulation</p><h3>UCLA-ROMS</h3><p>Numerical ocean-model implementation, including vertical-coordinate calculations and model output.</p></article>
 <article class="panel"><p class="mini">Data and analysis</p><h3>ROMS-Tools</h3><p>Grid and forcing preparation, partitioning, carbon-quantity conversions, and simulation analysis.</p></article>
 <article class="panel"><p class="mini">Workflow</p><h3>C-Star</h3><p>Model configuration, Forge input generation, executable checks, and orchestration.</p></article>
 </div>
-<p class="note small">Attribution and status: [C]Worthy maintains the upstream software. RLT-CSTAR records independent research on public forks. Nine contributions are prepared for coordinated upstream review; their upstream PRs remain unsubmitted.</p>
+<p class="note small">[C]Worthy and CESR-lab maintain their respective upstream repositories. Four upstream PRs have been submitted across ROMS-Tools and UCLA-ROMS; other audited branches are not submitted. ROMS-MARBL-GPU is a prospective RLT research target. See the dated status records below.</p><div class="repos"><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU <span>CUDA Fortran beta · CPU/GPU numerical comparisons</span></a><a href="https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus">GPU announcement <span>Scott Bachman · December 2, 2026</span></a></div>
 </section>
 <section aria-labelledby="verification-title" id="verification">
 <p class="eyebrow">Convergent · RLT · AI · Formal verification</p>
@@ -124,12 +92,12 @@
 <p class="note small">AI-assisted work receives independent review and executable tests. RLT certificates, Lean proofs, compiled reference programs, numerical comparisons, and scientific observations each support distinct claims.</p>
 </section>
 <section aria-labelledby="progress-title" id="progress">
-<p class="eyebrow">Independent study · RLT-CSTAR-001–011 · November 2026</p>
+<p class="eyebrow">Historical source study · RLT-CSTAR-001–011 · November 2026</p>
 <h2 id="progress-title">Results: verified research branches and reproducible tests.</h2>
-<p class="section-intro">The study has recorded 31 findings: corrected engineering defects, reproduced numerical behavior, documented software limitations, and scientific decisions reserved for domain review. Nine PR drafts have published source branches and branch-specific verification across three repositories. Their upstream submission is reserved for a coordinated review sequence.</p>
+<p class="section-intro">The initial November study recorded 31 findings and nine draft work items across three repositories. This section preserves the historical evidence; four subsequent upstream PRs have now been submitted, and their present statuses are recorded above.</p>
 <div aria-label="Current independently reported evidence" class="cols">
 <article class="panel"><p class="mini">RLT certificates</p><h3>17 ACCEPT / 18</h3><p>One known term-node limit produces MALFORMED; tamper controls are rejected. Lean companion proofs were checked. RLT kernel unchanged.</p></article>
-<article class="panel"><p class="mini">Prepared contributions</p><h3>9 PR drafts</h3><p>2 UCLA-ROMS, 5 ROMS-Tools, 2 C-Star. Source branches and supporting CI are on independent forks.</p></article>
+<article class="panel"><p class="mini">Historical branch register</p><h3>9 draft work items</h3><p>November inventory, not the current upstream submission count. See the application and contributions section above.</p></article>
 <article class="panel"><p class="mini">Model reference checks</p><h3>GNU + Intel</h3><p>UCLA-ROMS: 126 tests passed per compiler, zero reference-hash mismatches after the documented update.</p></article>
 </div>
 <ol class="progress">
@@ -142,9 +110,9 @@
 <p class="note small">Verification boundaries: ROMS-Tools Copernicus tests require credentials absent from the research forks. One intermittent dask regridding failure passed on rerun; its cause remains under investigation. C-Star macOS unit tests completed before the job's summary timeout. Intel full-field differences are supported by CI statistics. Physical carbon-removal outcomes require observational validation.</p>
 </section>
 <section aria-labelledby="roadmaps-title" id="roadmaps">
-<p class="eyebrow">Proposed contribution sequence · Upstream review forthcoming</p>
-<h2 id="roadmaps-title">Three codebases. Nine verified contribution drafts.</h2>
-<p class="section-intro">Each contribution has a published source branch, recorded test evidence, and an explicit dependency order. The roadmap sets out the proposed sequence for maintainer review, upstream PR submission, and release coordination.</p>
+<p class="eyebrow">November 2026 roadmap · Historical snapshot</p>
+<h2 id="roadmaps-title">Original research sequence and source branches.</h2>
+<p class="section-intro">This records the earlier proposed dependency sequence. Current submitted PRs, subsequent audits, and outstanding HOLD findings are documented in the dated status register above.</p>
 <div class="roadmap"><h3>UCLA-ROMS · UR-1 → UR-2</h3>
 <ol>
 <li><strong>UR-1:</strong> validate the base commit before an output comparison (<a href="https://github.com/thinkthoughts/ucla-roms/tree/rlt-cstar/f028-base-sha">research branch</a>). A step harness corrected eight erroneous outcomes among 24 cases.</li>
@@ -175,14 +143,14 @@
 <section aria-labelledby="sources-title" id="sources">
 <p class="eyebrow">Evidence and source code</p>
 <h2 id="sources-title">Source code, verification records, and reproducible evidence.</h2>
-<p class="section-intro">These repositories provide the source branches, tests, formal certificates, and verification records behind the project. [C]Worthy maintains the upstream software; RLT-CSTAR's proposed contributions are published on independent forks and organized for upstream review.</p>
+<p class="section-intro">These repositories provide the source branches, tests, formal certificates and verification records. Four upstream PRs have since been submitted. The new GPU repo is currently a research lead, not an RLT contribution or completed validation.</p>
 <div class="repos">
 <a href="https://github.com/thinkthoughts/rlt/tree/research/rlt-cstar-011">RLT-CSTAR research <span>Certificates, Lean checks, milestones, research records</span></a>
 <a href="https://github.com/thinkthoughts/roms-tools">ROMS-Tools fork <span>Five tested proposed contribution branches</span></a>
 <a href="https://github.com/thinkthoughts/ucla-roms">UCLA-ROMS fork <span>Numerical stability, reference checks, workflow correction</span></a>
-<a href="https://github.com/thinkthoughts/C-Star">C-Star fork <span>Forge validation and model workflow tests</span></a>
+<a href="https://github.com/thinkthoughts/C-Star">C-Star fork <span>Forge validation and time-step divisibility branch</span></a><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU upstream <span>New CUDA Fortran beta; prospective RLT-GPU-001</span></a>
 </div>
-<p class="small" style="margin-top:24px"><a href="https://github.com/CWorthy-ocean">[C]Worthy upstream repositories</a> · <a href="https://formalize.now/rlt">RLT</a> · <a href="https://www.convergentresearch.org/">Convergent Research</a> · <a href="https://repairearth.ai/">Repair Earth</a></p>
+<p class="small" style="margin-top:24px"><a href="https://rlt-fro.now/cross-fro/cworthy/">RLT-FRO [C]Worthy record</a> · <a href="https://github.com/CWorthy-ocean">[C]Worthy upstream repositories</a> · <a href="https://formalize.now/rlt">RLT</a> · <a href="https://www.convergentresearch.org/">Convergent Research</a> · <a href="https://repairearth.ai/">Repair Earth</a></p>
 </section>
 </main>
 <div class="wrap">
@@ -191,5 +159,6 @@
 <span>Leading specifications admit trailing generalizations.</span>
 </footer>
 </div>
+<script>(function(){var b=document.getElementById('theme-toggle');if(!b)return;var root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}var saved='dark';try{var v=localStorage.getItem('rlt-theme');if(v==='light'||v==='dark')saved=v}catch(e){}set(saved);b.addEventListener('click',function(){var next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
 </body>
 </html>
