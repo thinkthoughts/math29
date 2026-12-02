@@ -502,32 +502,32 @@ footer {
    One design system for every page; no page-specific theme palettes.
    ============================================================== */
 :root {
-  --page-bg: #ffffff;
+  --page-bg: #f8fafc;
   --card-bg: #ffffff;
-  --text: #142335;
-  --muted: #526272;
-  --line: #d8e0e7;
-  --paper: #f5f8f9;
-  --link: #246956;
-  --nav-surface: #05264a;
-  --nav-ink: #f7fbff;
-  --nav-link: #9ee96c;
-  --heading-color: #16425b;
+  --text: #152a3a;
+  --muted: #516676;
+  --line: #d4e0e7;
+  --paper: #f0f5f8;
+  --link: #1764a3;
+  --nav-surface: #f0f5f8;
+  --nav-ink: #152a3a;
+  --nav-link: #116c79;
+  --heading-color: #152a3a;
   color-scheme: light;
 }
 
 html[data-theme="dark"] {
-  --page-bg: #081929;
-  --card-bg: #10283b;
-  --text: #eaf3f7;
-  --muted: #bdd0dd;
-  --line: #335268;
-  --paper: #10263a;
-  --link: #9de2b2;
-  --nav-surface: #031625;
-  --nav-ink: #f4faff;
-  --nav-link: #b7ec83;
-  --heading-color: skyblue;
+  --page-bg: #0c141c;
+  --card-bg: #13212d;
+  --text: #eef4fb;
+  --muted: #b3c6d4;
+  --line: #304758;
+  --paper: #182a37;
+  --link: #a8ceff;
+  --nav-surface: #13212d;
+  --nav-ink: #eef4fb;
+  --nav-link: #75dcdb;
+  --heading-color: #f0c78e;
   color-scheme: dark;
 }
 
@@ -724,3 +724,15 @@ html[data-theme="light"] .hero-actions .secondary-link {
 .section .lead { color: var(--text); }
 .section .card h3 { margin-top: 12px; }
 .section .card cite { font-style: italic; }
+
+/* RLT-FRO cross-site visual alignment (December 2026).
+   Preserve the illustrated carbon reading pages, but share the research
+   palette, surface contrast, navigation radius and typography. */
+h1,h2,h3 {letter-spacing:-.035em;}
+.masthead {border-bottom:1px solid var(--line);box-shadow:none;}
+.masthead nav a,.theme-toggle {border-radius:8px;border-color:var(--line);color:var(--nav-ink);}
+.masthead nav a:hover,.theme-toggle:hover {background:var(--paper);}
+.theme-toggle {background:var(--paper);border:1px solid var(--line);}
+.wordmark .mark {border-color:var(--nav-link);color:var(--nav-link);}
+.wordmark .domain {color:var(--nav-link);}
+html[data-theme="dark"] .hero.plain h1 {color:var(--heading-color);}
