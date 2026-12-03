@@ -45,10 +45,11 @@
 <p>Dan Hawkley submitted an application for a position at [C]Worthy and received an automatic confirmation that it was logged for rolling review. No interview, employment offer, or substantive response has been recorded as of December 2, 2026. This status is applicant-reported, distinct from public GitHub evidence.</p>
 <div class="cols">
 <article class="panel"><p class="mini">Employment</p><h3>Application received</h3><p>Automatic receipt confirmed. Further response not recorded.</p></article>
-<article class="panel"><p class="mini">Submitted code</p><h3>Six upstream PRs</h3><p>All six confirmed open: ROMS-Tools #742/#743, UCLA-ROMS #112/#113, <a href="https://github.com/CWorthy-ocean/C-Star/pull/989">C-Star #989</a> and <a href="https://github.com/CWorthy-ocean/hvalfjordur-recipes/pull/3">Hvalfjörður #3</a>. Maintainer acceptance is not established.</p></article>
+<article class="panel"><p class="mini">Submitted code</p><h3>Seven upstream PRs</h3><p>Seven submitted: ROMS-Tools #742/#743/<a href="https://github.com/CWorthy-ocean/roms-tools/pull/744">#744</a>, UCLA-ROMS #112/#113, <a href="https://github.com/CWorthy-ocean/C-Star/pull/989">C-Star #989</a> and <a href="https://github.com/CWorthy-ocean/hvalfjordur-recipes/pull/3">Hvalfjörður #3</a>. Maintainer acceptance is not established.</p></article>
 <article class="panel"><p class="mini">Verification</p><h3>C-Star integration audit PASS</h3><p>Narrow and scoped Forge/spinup integration candidates independently audited PASS; upstream submission pending.</p></article>
 </div>
 <ol class="progress">
+<li><span class="step">RT-6D · submitted</span><div><h3>ROMS-Tools: paired velocity depth correspondence</h3><p>When only one velocity component is requested, the automatically included partner previously retained native vertical layers instead of physical depths. A one-line correction resolved three reproduced failures; six numerical comparisons and 15 targeted upstream tests passed on the candidate. The strengthened test rejected the baseline across three fixture configurations. <a href="https://github.com/CWorthy-ocean/roms-tools/pull/744">PR #744</a> is open and unmerged. RT-6A/B passed 18 synthetic collocation and rotation cases; RT-6C characterized coastal-mask sensitivity. These are operator-executed software checks, not independent external audit or physical validation. <a href="https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/ASSESSMENT.md">RT-6 evidence</a>.</p></div></li>
 <li><span class="step">RT-4 · submitted</span><div><h3>ROMS-Tools: zero-valued stretching parameters</h3><p>Independent audit PASS. <a href="https://github.com/CWorthy-ocean/roms-tools/pull/742">PR #742</a> open, unmerged; acceptance not established.</p></div></li>
 <li><span class="step">RT-2 · submitted</span><div><h3>ROMS-Tools: carbon-to-CO₂ mass conversion</h3><p>Independent regression-test audit PASS. <a href="https://github.com/CWorthy-ocean/roms-tools/pull/743">PR #743</a> open, unmerged.</p></div></li>
 <li><span class="step">RT-3 / RT-5</span><div><h3>ROMS-Tools: audited dependent candidates</h3><p>CDR unit-contract and numerically stable SM09 branches have independent PASS records; not submitted. They depend respectively on RT-2 and RT-4.</p></div></li>
@@ -103,7 +104,7 @@
 <article class="panel"><p class="mini">Data and analysis</p><h3>ROMS-Tools</h3><p>Grid and forcing preparation, partitioning, carbon-quantity conversions, and simulation analysis.</p></article>
 <article class="panel"><p class="mini">Workflow</p><h3>C-Star</h3><p>Model configuration, Forge input generation, executable checks, and orchestration.</p></article>
 </div>
-<p class="note small">[C]Worthy and CESR-lab maintain their respective upstream repositories. Six upstream PRs confirmed submitted across ROMS-Tools, UCLA-ROMS, C-Star and Hvalfjörður recipes; other audited branches are not submitted. ROMS-MARBL-GPU is a prospective RLT research target. See the dated status records below.</p><div class="repos"><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU <span>CUDA Fortran beta · CPU/GPU numerical comparisons</span></a><a href="https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus">GPU announcement <span>Scott Bachman · December 2, 2026</span></a></div>
+<p class="note small">[C]Worthy and CESR-lab maintain their respective upstream repositories. Seven upstream PRs confirmed submitted across ROMS-Tools, UCLA-ROMS, C-Star and Hvalfjörður recipes; other audited branches are not submitted. ROMS-MARBL-GPU is a prospective RLT research target. See the dated status records below.</p><div class="repos"><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU <span>CUDA Fortran beta · CPU/GPU numerical comparisons</span></a><a href="https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus">GPU announcement <span>Scott Bachman · December 2, 2026</span></a></div>
 </section>
 <section aria-labelledby="verification-title" id="verification">
 <p class="eyebrow">Convergent · RLT · AI · Formal verification</p>
@@ -120,7 +121,7 @@
 <section aria-labelledby="progress-title" id="progress">
 <p class="eyebrow">Historical source study · RLT-CSTAR-001–011 · November 2026</p>
 <h2 id="progress-title">Results: verified research branches and reproducible tests.</h2>
-<p class="section-intro">The initial November study recorded 31 findings and nine draft work items across three repositories. This section preserves the historical evidence; six subsequent upstream PRs are confirmed submitted, and their present statuses are recorded above.</p>
+<p class="section-intro">The initial November study recorded 31 findings and nine draft work items across three repositories. This section preserves the historical evidence; seven subsequent upstream PRs are confirmed submitted, and their present statuses are recorded above.</p>
 <div aria-label="Current independently reported evidence" class="cols">
 <article class="panel"><p class="mini">RLT certificates</p><h3>17 ACCEPT / 18</h3><p>One known term-node limit produces MALFORMED; tamper controls are rejected. Lean companion proofs were checked. RLT kernel unchanged.</p></article>
 <article class="panel"><p class="mini">Historical branch register</p><h3>9 draft work items</h3><p>November inventory, not the current upstream submission count. See the application and contributions section above.</p></article>
@@ -169,10 +170,10 @@
 <section aria-labelledby="sources-title" id="sources">
 <p class="eyebrow">Evidence and source code</p>
 <h2 id="sources-title">Source code, verification records, and reproducible evidence.</h2>
-<p class="section-intro">These repositories provide the source branches, tests, formal certificates and verification records. Six upstream PRs confirmed submitted. Hvalfjörður has an independently audited and submitted metadata candidate; GPU and ocean-metrics remain research leads.</p>
+<p class="section-intro">These repositories provide the source branches, tests, formal certificates and verification records. Seven upstream PRs confirmed submitted. Hvalfjörður has an independently audited and submitted metadata candidate; GPU and ocean-metrics remain research leads.</p>
 <div class="repos">
 <a href="https://github.com/thinkthoughts/rlt/tree/research/rlt-cstar-011">RLT-CSTAR research <span>Certificates, Lean checks, milestones, research records</span></a>
-<a href="https://github.com/thinkthoughts/roms-tools">ROMS-Tools fork <span>Five tested proposed contribution branches</span></a>
+<a href="https://github.com/thinkthoughts/roms-tools">ROMS-Tools fork <span>Tested contribution branches and RT-6D</span></a>
 <a href="https://github.com/thinkthoughts/ucla-roms">UCLA-ROMS fork <span>Numerical stability, reference checks, workflow correction</span></a>
 <a href="https://github.com/thinkthoughts/C-Star">C-Star fork <span>Forge validation and time-step divisibility branch</span></a><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU upstream <span>New CUDA Fortran beta; prospective RLT-GPU-001</span></a>
 </div>
