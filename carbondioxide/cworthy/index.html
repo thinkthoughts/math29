@@ -65,7 +65,7 @@
 <p class="note small">Independent PASS refers to scoped software checks, not full ROMS integration or physical verification. No upstream PR, employment result or model outcome is implied beyond the expressly linked evidence. <a href="https://rlt-fro.now/contributions.json">Contribution status register</a> · <a href="https://rlt-fro.now/research-queue.json">Active research queue</a> · <a href="https://rlt-fro.now/attribution/">Attribution policy</a>.</p>
 </section>
 <section aria-labelledby="gpu-title" id="gpu">
-<p class="eyebrow">New repository · CPU/GPU correspondence · RLT-GPU-001 investigation underway</p>
+<p class="eyebrow">New repository · CPU/GPU correspondence · RLT-GPU-001 evidence received · RLT-GPU-002 underway</p>
 <h2 id="gpu-title">ROMS-MARBL-GPU: faster modeling, independently testable claims.</h2>
 <p>On December 2, 2026, [C]Worthy published Scott Bachman's article <a href="https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus">Towards more performant regional ocean modeling on GPUs</a>. The CUDA Fortran beta includes physics, MARBL biogeochemistry and CDR tracers, and documents CPU/GPU comparisons. The authors report a 21× full-time-step node-for-node speedup on their Pacific benchmark and an 11× end-to-end speedup for a 120-day California Current run. Both are workload- and hardware-specific upstream results, not independently repeated by RLT.</p>
 <div class="cols">
@@ -73,7 +73,8 @@
 <article class="panel"><p class="mini">Compatibility</p><h3>UCLA-ROMS v0.11.0</h3><p>The beta reads CPU namelist and input files in a documented compatibility scope; C-Star blueprint support is planned, not yet delivered.</p></article>
 <article class="panel"><p class="mini">RLT entry</p><h3>Comparison-tool verification</h3><p>Proposed read-only audit of variable coverage, equality rules, process exit status, and synthetic NetCDF cases.</p></article>
 </div>
-<p class="note small">Initial code inspection of <a href="https://github.com/CWorthy-ocean/roms-marbl-gpu/blob/main/tools/cmp_nc.py"><code>tools/cmp_nc.py</code></a> shows variables unique to either file are reported but omitted from equality checks, and reported differences are not explicitly returned as a failure exit status. These are research hypotheses for adversarial tests, not established runtime defects, accepted patches or scientific validation.</p>
+<p><strong>RLT-GPU-001A / B — evidence received.</strong> Claude reports two candidates for <a href="https://github.com/CWorthy-ocean/roms-marbl-gpu/blob/main/tools/cmp_nc.py"><code>tools/cmp_nc.py</code></a>: stored-bit comparison corrections (A), and dependent exit-status, complete JSON and opt-in strict comparison interfaces (B). The reported 30 synthetic fixture pairs distinguish signed zero, NaN payloads and storage types while normalizing byte order. Reported verification includes 60 reference verdicts, 22 unchanged baseline text outputs and 11 negative controls. Missing variables are listed and skipped as documented; default acceptance policy remains open. Earlier numerical equality verdicts alone do not establish stored-bit identity, but no actual difference in previously compared production files is asserted. Independent VPS verification pending; neither candidate submitted. <a href="https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RLT-GPU-001/RECEIPT.md">Evidence receipt</a>.</p>
+<p><strong>RLT-GPU-002 — investigation underway.</strong> Sibling bitwise tools, shared comparison semantics and archived evidence where available. No GPU physics or performance validation is claimed.</p>
 <div class="repos"><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">GPU repository <span>GPLv3 · source and beta documentation</span></a><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu/blob/main/AGENTS.md">Verification protocol <span>CPU parity, tiling, numerical tolerance and reproducibility</span></a></div>
 </section>
 <section aria-labelledby="validation-title" id="validation">
@@ -180,7 +181,7 @@
 <a href="https://github.com/thinkthoughts/rlt/tree/research/rlt-cstar-011">RLT-CSTAR research <span>Certificates, Lean checks, milestones, research records</span></a>
 <a href="https://github.com/thinkthoughts/roms-tools">ROMS-Tools fork <span>Tested contribution branches, RT-6D and RT-6E.1A.1</span></a>
 <a href="https://github.com/thinkthoughts/ucla-roms">UCLA-ROMS fork <span>Numerical stability, reference checks, workflow correction</span></a>
-<a href="https://github.com/thinkthoughts/C-Star">C-Star fork <span>Forge validation and time-step divisibility branch</span></a><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU upstream <span>New CUDA Fortran beta; RLT-GPU-001 source investigation underway</span></a>
+<a href="https://github.com/thinkthoughts/C-Star">C-Star fork <span>Forge validation and time-step divisibility branch</span></a><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU upstream <span>New CUDA Fortran beta; RLT-GPU-001 evidence received</span></a>
 </div>
 <p class="small" style="margin-top:24px"><a href="https://rlt-fro.now/cross-fro/cworthy/">RLT-FRO [C]Worthy record</a> · <a href="https://github.com/CWorthy-ocean">[C]Worthy upstream repositories</a> · <a href="https://formalize.now/rlt">RLT</a> · <a href="https://www.convergentresearch.org/">Convergent Research</a> · <a href="https://repairearth.ai/">Repair Earth</a></p>
 </section>
