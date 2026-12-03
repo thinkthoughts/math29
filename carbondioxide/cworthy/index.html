@@ -22,7 +22,7 @@
 <h1>[C]Worthy</h1>
 <!--<p class="lead">The Earth's carbon cycle is its history. It's imperative that we prioritize accurate science like clean datacenters ocean carbon dioxide removal.</p>
 <p class="lede-note">-->
-<p class="lead">[C]Worthy develops open-source tools for ocean carbon dioxide removal research. Dan Hawkley is conducting independent Reading Level Test (RLT) research and code-level contributions across C-Star, ROMS-Tools, UCLA-ROMS, and the newly published ROMS-MARBL-GPU repository, with Hvalfjörður recipes and ocean-metrics added as prospective research targets. An employment application and public source contributions are documented separately; neither establishes affiliation or endorsement.</p>
+<p class="lead">[C]Worthy develops open-source tools for ocean carbon dioxide removal research. Dan Hawkley is conducting independent Reading Level Test (RLT) research and code-level contributions across C-Star, ROMS-Tools, UCLA-ROMS, and the newly published ROMS-MARBL-GPU repository, with an independently audited contribution submitted to Hvalfjörður recipes and ocean-metrics added as a prospective research target. An employment application and public source contributions are documented separately; neither establishes affiliation or endorsement.</p>
 <div class="actions"><a href="#status">Application and contributions ↓</a><a href="#gpu">ROMS-MARBL-GPU ↓</a><a href="#progress">RLT verification records ↓</a><a href="https://rlt-fro.now/cross-fro/cworthy/">RLT-FRO research page ↗</a></div>
 </div>
 <section aria-labelledby="status-title" id="status">
@@ -31,7 +31,7 @@
 <p>Dan Hawkley submitted an application for a position at [C]Worthy and received an automatic confirmation that it was logged for rolling review. No interview, employment offer, or substantive response has been recorded as of December 2, 2026. This status is applicant-reported, distinct from public GitHub evidence.</p>
 <div class="cols">
 <article class="panel"><p class="mini">Employment</p><h3>Application received</h3><p>Automatic receipt confirmed. Further response not recorded.</p></article>
-<article class="panel"><p class="mini">Submitted code</p><h3>Five upstream PRs</h3><p>Two ROMS-Tools and two UCLA-ROMS PRs previously confirmed open; a fifth, C-Star runtime PR, is contributor-reported submitted with upstream checks pending.</p></article>
+<article class="panel"><p class="mini">Submitted code</p><h3>Six upstream PRs</h3><p>Two ROMS-Tools and two UCLA-ROMS PRs previously confirmed open; C-Star runtime and Hvalfjörður metadata PRs are contributor-reported submitted. Maintainer acceptance is not established.</p></article>
 <article class="panel"><p class="mini">Verification</p><h3>C-Star integration audit PASS</h3><p>Narrow and scoped Forge/spinup integration candidates independently audited PASS; upstream submission pending.</p></article>
 </div>
 <ol class="progress">
@@ -60,11 +60,11 @@
 <p class="eyebrow">New research targets · December 2, 2026 · RLT-HVF-001 PASS / RLT-OM-001 proposed</p>
 <h2 id="validation-title">Scientific applications and model–observation correspondence.</h2>
 <div class="cols">
-<article class="panel"><p class="mini">RLT-HVF-001 · Independent PASS</p><h3>Hvalfjörður recipes</h3><p>Reproducible ocean alkalinity enhancement modeling in Iceland. Initial inspection of <a href="https://github.com/thinkthoughts/hvalfjordur-recipes/blob/main/analysis/roms_regrid.py"><code>analysis/roms_regrid.py</code></a> confirms reversed longitude and latitude unit declarations in all three regridding functions. Metadata-only candidate <a href="https://github.com/thinkthoughts/hvalfjordur-recipes/commit/0318f158b3bbd0c29a57e7b9b09caeed6af98936"><code>0318f15</code></a> independently audited PASS: three baseline failures and three candidate passes, 20 constructor-boundary equivalence cases and eight real xESMF 0.9.2 cases with unchanged numerical values. CF coordinate identification corrected. <a href="https://github.com/thinkthoughts/rlt-fro/tree/main/evidence/RLT-HVF-001">Audit evidence</a>. Axis spacing, endpoint counts and staggered-grid correspondence remain separate research questions.</p></article>
+<article class="panel"><p class="mini">RLT-HVF-001 · Independent PASS · Submitted</p><h3>Hvalfjörður recipes</h3><p>Reproducible ocean alkalinity enhancement modeling in Iceland. Initial inspection of <a href="https://github.com/thinkthoughts/hvalfjordur-recipes/blob/main/analysis/roms_regrid.py"><code>analysis/roms_regrid.py</code></a> confirms reversed longitude and latitude unit declarations in all three regridding functions. Metadata-only candidate <a href="https://github.com/thinkthoughts/hvalfjordur-recipes/commit/0318f158b3bbd0c29a57e7b9b09caeed6af98936"><code>0318f15</code></a> independently audited PASS: three baseline failures and three candidate passes, 20 constructor-boundary equivalence cases and eight real xESMF 0.9.2 cases with unchanged numerical values. CF coordinate identification corrected. <a href="https://github.com/thinkthoughts/rlt-fro/tree/main/evidence/RLT-HVF-001">Audit evidence</a>. Axis spacing, endpoint counts and staggered-grid correspondence remain separate research questions.</p></article>
 <article class="panel"><p class="mini">RLT-OM-001 · Proposed</p><h3>Ocean Metrics</h3><p>Model–observation alignment, spatial and temporal coordinates, units, masks, skill metrics and reproducibility. Proposed source-pinned investigation and independently testable comparison contracts.</p></article>
 <article class="panel"><p class="mini">Cross-repository research</p><h3>Scientific workflow correspondence</h3><p>Connect simulation preparation, execution, numerical output and evaluation. Hvalfjörður nested domains offer candidate application cases for C-Star time-step contracts. Physical carbon-removal conclusions require independent observational evidence.</p></article>
 </div>
-<p class="note small">Both repositories have been forked. Hvalfjörður metadata correction independently audited on synthetic grids; actual Anvil outputs untested. Tests require pytest, NumPy, xarray and SciPy; no existing test CI. No Hvalfjörður upstream PR submitted.</p>
+<p class="note small">Both repositories have been forked. Hvalfjörður metadata correction independently audited on synthetic grids; actual Anvil outputs untested. Tests require pytest, NumPy, xarray and SciPy; no existing test CI. Hvalfjörður upstream PR submitted (contributor-reported); PR number and review status await independent confirmation.</p>
 <div class="repos"><a href="https://github.com/thinkthoughts/hvalfjordur-recipes">Hvalfjörður recipes fork <span>RLT-HVF-001 · independently audited metadata correction</span></a><a href="https://github.com/thinkthoughts/ocean-metrics">Ocean Metrics fork <span>RLT-OM-001 · proposed validation research</span></a><a href="https://github.com/CWorthy-ocean/hvalfjordur-recipes">Hvalfjörður upstream <span>Scientific application</span></a><a href="https://github.com/CWorthy-ocean/ocean-metrics">Ocean Metrics upstream <span>Model–observation evaluation</span></a></div>
 </section>
 <section aria-labelledby="earth-title" id="earth">
@@ -88,7 +88,7 @@
 <article class="panel"><p class="mini">Data and analysis</p><h3>ROMS-Tools</h3><p>Grid and forcing preparation, partitioning, carbon-quantity conversions, and simulation analysis.</p></article>
 <article class="panel"><p class="mini">Workflow</p><h3>C-Star</h3><p>Model configuration, Forge input generation, executable checks, and orchestration.</p></article>
 </div>
-<p class="note small">[C]Worthy and CESR-lab maintain their respective upstream repositories. Five upstream PRs reported submitted across ROMS-Tools, UCLA-ROMS and C-Star; other audited branches are not submitted. ROMS-MARBL-GPU is a prospective RLT research target. See the dated status records below.</p><div class="repos"><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU <span>CUDA Fortran beta · CPU/GPU numerical comparisons</span></a><a href="https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus">GPU announcement <span>Scott Bachman · December 2, 2026</span></a></div>
+<p class="note small">[C]Worthy and CESR-lab maintain their respective upstream repositories. Six upstream PRs reported submitted across ROMS-Tools, UCLA-ROMS, C-Star and Hvalfjörður recipes; other audited branches are not submitted. ROMS-MARBL-GPU is a prospective RLT research target. See the dated status records below.</p><div class="repos"><a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">ROMS-MARBL-GPU <span>CUDA Fortran beta · CPU/GPU numerical comparisons</span></a><a href="https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus">GPU announcement <span>Scott Bachman · December 2, 2026</span></a></div>
 </section>
 <section aria-labelledby="verification-title" id="verification">
 <p class="eyebrow">Convergent · RLT · AI · Formal verification</p>
@@ -105,7 +105,7 @@
 <section aria-labelledby="progress-title" id="progress">
 <p class="eyebrow">Historical source study · RLT-CSTAR-001–011 · November 2026</p>
 <h2 id="progress-title">Results: verified research branches and reproducible tests.</h2>
-<p class="section-intro">The initial November study recorded 31 findings and nine draft work items across three repositories. This section preserves the historical evidence; five subsequent upstream PRs have now been reported submitted, and their present statuses are recorded above.</p>
+<p class="section-intro">The initial November study recorded 31 findings and nine draft work items across three repositories. This section preserves the historical evidence; six subsequent upstream PRs have now been reported submitted, and their present statuses are recorded above.</p>
 <div aria-label="Current independently reported evidence" class="cols">
 <article class="panel"><p class="mini">RLT certificates</p><h3>17 ACCEPT / 18</h3><p>One known term-node limit produces MALFORMED; tamper controls are rejected. Lean companion proofs were checked. RLT kernel unchanged.</p></article>
 <article class="panel"><p class="mini">Historical branch register</p><h3>9 draft work items</h3><p>November inventory, not the current upstream submission count. See the application and contributions section above.</p></article>
@@ -154,7 +154,7 @@
 <section aria-labelledby="sources-title" id="sources">
 <p class="eyebrow">Evidence and source code</p>
 <h2 id="sources-title">Source code, verification records, and reproducible evidence.</h2>
-<p class="section-intro">These repositories provide the source branches, tests, formal certificates and verification records. Five upstream PRs reported submitted. Hvalfjörður has an independently audited metadata candidate; GPU and ocean-metrics remain research leads.</p>
+<p class="section-intro">These repositories provide the source branches, tests, formal certificates and verification records. Six upstream PRs reported submitted. Hvalfjörður has an independently audited and submitted metadata candidate; GPU and ocean-metrics remain research leads.</p>
 <div class="repos">
 <a href="https://github.com/thinkthoughts/rlt/tree/research/rlt-cstar-011">RLT-CSTAR research <span>Certificates, Lean checks, milestones, research records</span></a>
 <a href="https://github.com/thinkthoughts/roms-tools">ROMS-Tools fork <span>Five tested proposed contribution branches</span></a>
